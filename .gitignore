@@ -1,0 +1,18 @@
+# Segredos — nunca versionar
+.env
+
+# Licenças e identificação do computador
+licencas.json
+licencas.json.tmp
+.machine_id
+
+# Atualizações e registros
+backups/
+logs/
+*.zip
+!pacote-contabilidade-windows.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,54 @@
+{
+  "versao": "1.1.1",
+  "atualizado_em": "2026-12-21",
+  "arquivos": [
+    {
+      "nome": ".env.example",
+      "sha256": "d80034c673ea2452cfbb741671567436a8d851a0ec7de41e17d62cb2a00572c9"
+    },
+    {
+      "nome": ".gitignore",
+      "sha256": "03bcae487a9422b665bb48008dfc24a55eeb28777ba3f680f9c2a6fd70ceaa79"
+    },
+    {
+      "nome": "ABRIR-SISTEMA.bat",
+      "sha256": "2f80ac30a9e2ed8553b250bc46eaf24dfdcac74872773a89d545a800f30c1e6a"
+    },
+    {
+      "nome": "ATUALIZAR-DIARIO.bat",
+      "sha256": "574b46e87aee662ae4335f104c6d8042d77781bbc20c6ae2a0be97671ad3894b"
+    },
+    {
+      "nome": "INSTALAR-WINDOWS.bat",
+      "sha256": "6f60b26ac168f54ff0e5756f20596a7caba1ad4ebad03b948de680088ba6fd51"
+    },
+    {
+      "nome": "README.md",
+      "sha256": "48828b00bca53f3832f2343aeb58538b2f8024c74b336ed0b9efb22c67be6690"
+    },
+    {
+      "nome": "app_web.py",
+      "sha256": "e424e500348e2b87ccd39a545e0bba9ec47250f1982a7d542487045c7c394a0e"
+    },
+    {
+      "nome": "atualizador.py",
+      "sha256": "7fe885465de729db6814551951fe00c42957758cdf1f44339cd8115b6c1bb516"
+    },
+    {
+      "nome": "config.py",
+      "sha256": "d9f7daf04f06f45efc686ad5a1abbb49fdd9efec099aa8bdb79e8267c11e6849"
+    },
+    {
+      "nome": "consultar_mei.py",
+      "sha256": "a5307c867bb389ebb2c0dbe715ddc7ea26c63a393519adf8f4e0a21b3e00aa2b"
+    },
+    {
+      "nome": "dados_teste_mei.json",
+      "sha256": "571310106634f9025c81510aa787605f0f92fd7bdad44020a8782613807e7a74"
+    },
+    {
+      "nome": "regras_tributarias_2027.json",
+      "sha256": "b03331e245915ee914f5847ad277af325b8e1b0c3d0f2fc9114be9caaed887e9"
+    }
+  ]
+}
