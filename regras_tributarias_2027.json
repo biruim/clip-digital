@@ -1,0 +1,389 @@
+{
+  "versao": "1.1.0",
+  "atualizado_em": "2026-12-21",
+  "descricao": "Base de regras tributárias 2027 do Clip Digital. Os valores e referências legais devem ser confirmados na legislação oficial antes de uso em casos concretos.",
+  "aviso": "Conteúdo de apoio. Toda conclusão deve ser revisada pela contadora responsável.",
+  "modulos": {
+    "mei": {
+      "nome": "MEI",
+      "regras": [
+        {
+          "tema": "Teto de faturamento 2027",
+          "referencia": "LC 238/2026",
+          "texto": "O limite de receita bruta anual do MEI passa a ser R$ 110.000,00 em 2027."
+        },
+        {
+          "tema": "Teto de faturamento 2028",
+          "referencia": "LC 238/2026",
+          "texto": "Em 2028 o limite de receita bruta anual do MEI passa a ser R$ 140.000,00."
+        },
+        {
+          "tema": "Empregados",
+          "referencia": "LC 238/2026",
+          "texto": "O MEI pode contratar até 2 empregados."
+        },
+        {
+          "tema": "Perdão de DAS-MEI vencido",
+          "referencia": "LC 238/2026",
+          "texto": "DAS-MEI vencidos até 13/10/2026 foram perdoados conforme a LC 238/2026."
+        },
+        {
+          "tema": "PIX no CPF",
+          "referencia": "Resolução CGSN 183/2025",
+          "texto": "Recebimentos via PIX na conta CPF do titular, relativos à atividade do MEI, contam para o teto de faturamento."
+        },
+        {
+          "tema": "DASN-Simei como documento fiscal",
+          "referencia": "Resolução CGSN 195/2026",
+          "texto": "A declaração anual DASN-Simei pode servir como documento fiscal nas vendas para consumidor pessoa física."
+        },
+        {
+          "tema": "DAS-MEI 2027",
+          "referencia": "Salário mínimo 2027",
+          "texto": "Com o salário mínimo de 2027 em R$ 1.743,00, o INSS do MEI é 5% = R$ 87,15, somado a ICMS de R$ 1,00 (comércio/indústria) e/ou ISS de R$ 5,00 (serviços)."
+        },
+        {
+          "tema": "Nanoempreendedor",
+          "referencia": "Decreto 13.140/2026",
+          "texto": "Regras específicas para o nanoempreendedor, conforme o Decreto 13.140/2026. Verificar enquadramento e limites aplicáveis."
+        },
+        {
+          "tema": "Desenquadramento",
+          "referencia": "LC 238/2026",
+          "texto": "Acompanhar o faturamento acumulado e alertar quando se aproximar ou ultrapassar o teto, pois pode haver desenquadramento e tributação retroativa."
+        }
+      ]
+    },
+    "pessoa_fisica": {
+      "nome": "Pessoa Física",
+      "regras": [
+        {
+          "tema": "Isenção do IRPF",
+          "referencia": "Lei 15.270/2025",
+          "texto": "Rendimentos mensais de até R$ 5.000,00 ficam isentos de IRPF."
+        },
+        {
+          "tema": "Redução gradual",
+          "referencia": "Lei 15.270/2025",
+          "texto": "Entre R$ 5.000,00 e R$ 7.350,00 por mês há redução gradual do imposto."
+        },
+        {
+          "tema": "Imposto mínimo para altas rendas",
+          "referencia": "Lei 15.270/2025",
+          "texto": "Quem tem renda anual acima de R$ 600.000,00 fica sujeito a imposto mínimo de até 10%, apurado na declaração de 2027."
+        },
+        {
+          "tema": "Dividendos",
+          "referencia": "Lei 15.270/2025",
+          "texto": "Dividendos acima de R$ 50.000,00 por mês pagos pela mesma empresa à mesma pessoa física têm retenção de 10%."
+        },
+        {
+          "tema": "Títulos incentivados",
+          "referencia": "Lei 15.588/2026",
+          "texto": "Novos LCI, LCA, CRI, CRA e LIG emitidos a partir de 01/01/2027 têm IR de 5% retido na fonte."
+        },
+        {
+          "tema": "PF contribuinte da CBS e produtor rural PF",
+          "referencia": "Decreto 13.075/2026",
+          "texto": "Regras sobre pessoa física contribuinte da CBS e produtor rural pessoa física, conforme o Decreto 13.075/2026."
+        },
+        {
+          "tema": "Transferências CNPJ para CPF",
+          "referencia": "Boas práticas",
+          "texto": "Separar distribuição de lucros, pró-labore e receitas próprias da PF; documentar a origem dos valores para evitar autuação."
+        },
+        {
+          "tema": "Malha fina",
+          "referencia": "Boas práticas",
+          "texto": "Conferir se rendimentos, movimentações bancárias e PIX são compatíveis com o declarado; alertar divergências antes da entrega da declaração."
+        }
+      ]
+    },
+    "cnpj_grandes_empresas": {
+      "nome": "CNPJ e Grandes Empresas",
+      "regras": [
+        {
+          "tema": "Regimes",
+          "referencia": "Legislação vigente",
+          "texto": "Atender empresas do Simples Nacional, do Lucro Presumido e do Lucro Real, lendo XMLs de notas fiscais, extratos, planilhas e folhas de pagamento."
+        },
+        {
+          "tema": "Lucro Presumido acima de R$ 5 milhões",
+          "referencia": "LC 239/2026",
+          "texto": "No Lucro Presumido, há acréscimo de 20% nos percentuais de presunção sobre a parcela da receita que exceder R$ 5 milhões por ano."
+        },
+        {
+          "tema": "CBS e IBS em 2027",
+          "referencia": "Reforma Tributária",
+          "texto": "A partir de 01/01/2027 a CBS substitui PIS e Cofins, com alíquota de referência de 10,5% e alíquota padrão de 10,4%; o IBS é cobrado a 0,1%."
+        },
+        {
+          "tema": "IPI",
+          "referencia": "Reforma Tributária",
+          "texto": "O IPI fica zerado para produtos fora da Zona Franca de Manaus a partir de 2027."
+        },
+        {
+          "tema": "Imposto Seletivo",
+          "referencia": "Reforma Tributária",
+          "texto": "O Imposto Seletivo começa a ser cobrado em 02/02/2027."
+        },
+        {
+          "tema": "Cide-Digital e CSLL de bancos",
+          "referencia": "Legislação 2027",
+          "texto": "Cide-Digital de 5% e CSLL de 25% para bancos a partir de abril de 2027."
+        },
+        {
+          "tema": "Regime transitório",
+          "referencia": "Ato Conjunto RFB/CGIBS 15/2026",
+          "texto": "Regime transitório de janeiro a outubro de 2027 para cumprimento das obrigações da CBS e do IBS."
+        },
+        {
+          "tema": "Split Payment",
+          "referencia": "Reforma Tributária",
+          "texto": "Split Payment facultativo em operações B2B no segundo semestre de 2027, exceto para o MEI."
+        }
+      ]
+    },
+    "importacao_exportacao": {
+      "nome": "Importação e Exportação",
+      "regras": [
+        {
+          "tema": "Importação em 2027",
+          "referencia": "Reforma Tributária",
+          "texto": "A partir de 01/01/2027, CBS (10,4%) e IBS (0,1%) substituem o PIS-Importação e a Cofins-Importação."
+        },
+        {
+          "tema": "Compras internacionais até US$ 50",
+          "referencia": "Remessa Conforme / Lei 15.502/2026",
+          "texto": "A CBS e o IBS também incidem nas compras internacionais de até US$ 50 pelo programa Remessa Conforme."
+        },
+        {
+          "tema": "Imposto de Importação e taxas",
+          "referencia": "Legislação aduaneira",
+          "texto": "Continuam devidos o Imposto de Importação e as taxas aduaneiras aplicáveis."
+        },
+        {
+          "tema": "Exportações",
+          "referencia": "Reforma Tributária",
+          "texto": "As exportações são imunes à CBS e ao IBS, com manutenção e possibilidade de ressarcimento dos créditos."
+        },
+        {
+          "tema": "Fim do Reintegra",
+          "referencia": "Reforma Tributária",
+          "texto": "O Reintegra deixa de existir a partir de 01/01/2027."
+        }
+      ]
+    },
+    "atualizacoes_diarias": {
+      "nome": "Atualizações Diárias",
+      "descricao": "Boletim informativo com as últimas atualizações da legislação tributária e contábil brasileira (Receita Federal, CGSN, Congresso, STF e Reforma Tributária 2026/2027), organizado por situação: publicada / em vigor, começa a valer em breve e no Congresso / em tramitação.",
+      "formato": "boletim",
+      "legenda_status": {
+        "em_vigor": "Publicada / Em vigor",
+        "em_breve": "Começa a valer em breve",
+        "tramitacao": "No Congresso / Em tramitação"
+      },
+      "novidades": [
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "MEI",
+          "tema": "DASN-Simei como documento fiscal",
+          "norma": "Resolução CGSN 195/2026",
+          "vigencia": "Conforme a Resolução CGSN 195/2026",
+          "resumo": "A declaração anual DASN-Simei pode servir como documento fiscal nas vendas para consumidor pessoa física."
+        },
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "MEI",
+          "tema": "Perdão de DAS-MEI vencido",
+          "norma": "LC 238/2026",
+          "vigencia": "DAS-MEI vencidos até 13/10/2026",
+          "resumo": "DAS-MEI vencidos até 13/10/2026 foram perdoados conforme a LC 238/2026."
+        },
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "MEI",
+          "tema": "PIX no CPF",
+          "norma": "Resolução CGSN 183/2025",
+          "vigencia": "Conforme a Resolução CGSN 183/2025",
+          "resumo": "Recebimentos via PIX na conta CPF do titular, relativos à atividade do MEI, contam para o teto de faturamento."
+        },
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "MEI",
+          "tema": "Nanoempreendedor",
+          "norma": "Decreto 13.140/2026",
+          "vigencia": "Conforme o Decreto 13.140/2026",
+          "resumo": "Regras específicas para o nanoempreendedor, conforme o Decreto 13.140/2026. Verificar enquadramento e limites aplicáveis."
+        },
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "Pessoa Física",
+          "tema": "Isenção e redução do IRPF",
+          "norma": "Lei 15.270/2025",
+          "vigencia": "Conforme a Lei 15.270/2025",
+          "resumo": "Rendimentos mensais de até R$ 5.000,00 ficam isentos de IRPF; entre R$ 5.000,00 e R$ 7.350,00 por mês há redução gradual do imposto."
+        },
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "Pessoa Física",
+          "tema": "Imposto mínimo e dividendos",
+          "norma": "Lei 15.270/2025",
+          "vigencia": "Imposto mínimo apurado na declaração de 2027",
+          "resumo": "Renda anual acima de R$ 600.000,00 fica sujeita a imposto mínimo de até 10%, apurado na declaração de 2027. Dividendos acima de R$ 50.000,00 por mês pagos pela mesma empresa à mesma pessoa física têm retenção de 10%."
+        },
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "Pessoa Física",
+          "tema": "PF contribuinte da CBS e produtor rural PF",
+          "norma": "Decreto 13.075/2026",
+          "vigencia": "Conforme o Decreto 13.075/2026",
+          "resumo": "Regras sobre pessoa física contribuinte da CBS e produtor rural pessoa física, conforme o Decreto 13.075/2026."
+        },
+        {
+          "status": "em_vigor",
+          "status_rotulo": "Publicada / Em vigor",
+          "area": "CNPJ e Grandes Empresas",
+          "tema": "Lucro Presumido acima de R$ 5 milhões",
+          "norma": "LC 239/2026",
+          "vigencia": "Conforme a LC 239/2026",
+          "resumo": "No Lucro Presumido, há acréscimo de 20% nos percentuais de presunção sobre a parcela da receita que exceder R$ 5 milhões por ano."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "MEI",
+          "tema": "Novo teto de faturamento do MEI",
+          "norma": "LC 238/2026",
+          "vigencia": "A partir de 2027: R$ 110.000,00 | A partir de 2028: R$ 140.000,00",
+          "resumo": "O limite de receita bruta anual do MEI passa a ser R$ 110.000,00 em 2027 e R$ 140.000,00 em 2028. Acompanhar o faturamento, pois pode haver desenquadramento e tributação retroativa."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "MEI",
+          "tema": "Até 2 empregados no MEI",
+          "norma": "LC 238/2026",
+          "vigencia": "A partir de 2027",
+          "resumo": "O MEI pode contratar até 2 empregados."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "MEI",
+          "tema": "DAS-MEI 2027",
+          "norma": "Salário mínimo 2027",
+          "vigencia": "A partir de 2027",
+          "resumo": "Com o salário mínimo de 2027 em R$ 1.743,00, o INSS do MEI é 5% = R$ 87,15, somado a ICMS de R$ 1,00 (comércio/indústria) e/ou ISS de R$ 5,00 (serviços)."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "Pessoa Física",
+          "tema": "IR de 5% em títulos incentivados",
+          "norma": "Lei 15.588/2026",
+          "vigencia": "Emissões a partir de 01/01/2027",
+          "resumo": "Novos LCI, LCA, CRI, CRA e LIG emitidos a partir de 01/01/2027 têm IR de 5% retido na fonte."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "CNPJ e Grandes Empresas",
+          "tema": "CBS e IBS entram em vigor",
+          "norma": "Reforma Tributária",
+          "vigencia": "A partir de 01/01/2027",
+          "resumo": "A partir de 01/01/2027 a CBS substitui PIS e Cofins, com alíquota de referência de 10,5% e alíquota padrão de 10,4%; o IBS é cobrado a 0,1%."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "CNPJ e Grandes Empresas",
+          "tema": "IPI zerado",
+          "norma": "Reforma Tributária",
+          "vigencia": "A partir de 2027",
+          "resumo": "O IPI fica zerado para produtos fora da Zona Franca de Manaus a partir de 2027."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "CNPJ e Grandes Empresas",
+          "tema": "Imposto Seletivo",
+          "norma": "Reforma Tributária",
+          "vigencia": "A partir de 02/02/2027",
+          "resumo": "O Imposto Seletivo começa a ser cobrado em 02/02/2027."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "CNPJ e Grandes Empresas",
+          "tema": "Regime transitório da CBS e do IBS",
+          "norma": "Ato Conjunto RFB/CGIBS 15/2026",
+          "vigencia": "De janeiro a outubro de 2027",
+          "resumo": "Regime transitório de janeiro a outubro de 2027 para cumprimento das obrigações da CBS e do IBS."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "CNPJ e Grandes Empresas",
+          "tema": "Cide-Digital e CSLL de bancos",
+          "norma": "Legislação 2027",
+          "vigencia": "A partir de abril de 2027",
+          "resumo": "Cide-Digital de 5% e CSLL de 25% para bancos a partir de abril de 2027."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "CNPJ e Grandes Empresas",
+          "tema": "Split Payment",
+          "norma": "Reforma Tributária",
+          "vigencia": "Segundo semestre de 2027",
+          "resumo": "Split Payment facultativo em operações B2B no segundo semestre de 2027, exceto para o MEI."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "Importação e Exportação",
+          "tema": "CBS e IBS na importação",
+          "norma": "Reforma Tributária",
+          "vigencia": "A partir de 01/01/2027",
+          "resumo": "A partir de 01/01/2027, CBS (10,4%) e IBS (0,1%) substituem o PIS-Importação e a Cofins-Importação. Continuam devidos o Imposto de Importação e as taxas aduaneiras aplicáveis."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "Importação e Exportação",
+          "tema": "Compras internacionais até US$ 50",
+          "norma": "Remessa Conforme / Lei 15.502/2026",
+          "vigencia": "Conforme a Lei 15.502/2026",
+          "resumo": "A CBS e o IBS também incidem nas compras internacionais de até US$ 50 pelo programa Remessa Conforme."
+        },
+        {
+          "status": "em_breve",
+          "status_rotulo": "Começa a valer em breve",
+          "area": "Importação e Exportação",
+          "tema": "Exportações e fim do Reintegra",
+          "norma": "Reforma Tributária",
+          "vigencia": "A partir de 01/01/2027",
+          "resumo": "As exportações são imunes à CBS e ao IBS, com manutenção e possibilidade de ressarcimento dos créditos. O Reintegra deixa de existir a partir de 01/01/2027."
+        },
+        {
+          "status": "tramitacao",
+          "status_rotulo": "No Congresso / Em tramitação",
+          "area": "MEI",
+          "tema": "PLP 108/2021",
+          "norma": "PLP 108/2021",
+          "vigencia": "Em tramitação no Congresso; ainda não é lei",
+          "resumo": "Projeto ainda em tramitação no Congresso. Não usar como regra: os limites do MEI que valem são os da LC 238/2026 (R$ 110.000,00 em 2027 e R$ 140.000,00 em 2028)."
+        }
+      ],
+      "instrucoes_resposta": "Neste módulo, responda como um boletim informativo: diga o que mudou recentemente, cite a norma, informe a situação (Publicada / Em vigor, Começa a valer em breve ou No Congresso / Em tramitação) e a data de vigência. Use somente as novidades e regras desta base; não invente leis, datas ou valores. Deixe claro quando algo ainda está em tramitação e não vale como regra. Se a base não tiver a informação pedida, diga isso e recomende confirmar na fonte oficial."
+    }
+  }
+}

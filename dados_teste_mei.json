@@ -1,0 +1,32 @@
+{
+  "cliente": {
+    "nome": "Maria Aparecida Souza (fictício)",
+    "cnpj": "00.000.000/0001-00",
+    "tipo": "MEI",
+    "atividade": "Cabeleireira e manicure (salão de beleza em casa)",
+    "cnae_principal": "9602-5/01",
+    "ano_referencia": 2027,
+    "data_abertura": "2021-03-15"
+  },
+  "faturamento": {
+    "ano": 2027,
+    "faturamento_acumulado_ate_o_mes": "R$ 97.400,00",
+    "mes_referencia": "outubro/2027",
+    "faturamento_2026": "R$ 76.800,00",
+    "observacao": "Parte dos clientes paga direto via PIX no CPF da titular, sem passar pela conta do CNPJ."
+  },
+  "recebimentos_pix_cpf": {
+    "total_no_ano": "R$ 18.200,00",
+    "incluido_no_faturamento_acumulado": true,
+    "observacao": "Incluído nos R$ 97.400,00 acima; a cliente tem dúvida se precisa declarar."
+  },
+  "empregados": {
+    "quantidade": 1,
+    "observacao": "Uma ajudante registrada desde março de 2027."
+  },
+  "situacao_das": {
+    "guias_em_atraso": 0,
+    "observacao": "DAS-MEI pago em dia em 2027."
+  },
+  "duvida_tributaria": "Estou com R$ 97.400,00 faturados até outubro de 2027, incluindo R$ 18.200,00 recebidos por PIX no meu CPF. Ainda estou dentro do teto de R$ 110 mil do MEI em 2027 pela LC 238/2026? O que acontece se eu passar do teto até dezembro? Posso continuar com 1 empregada? Preciso somar o PIX recebido no CPF ao faturamento do MEI, e como fica o DAS-MEI?"
+}
